@@ -1,0 +1,8 @@
+[
+  "test_luot_dung_ma.py::test_100000_luot",
+  "test_luot_dung_ma.py::test_het_luot",
+  "test_luot_dung_ma.py::test_khach_da_dung_bao_truoc_het_luot",
+  "test_luot_dung_ma.py::test_ma_khong_ton_tai_va_khach_dung_nhieu_ma",
+  "test_luot_dung_ma.py::test_moi_khach_mot_lan",
+  "test_luot_dung_ma.py::test_them_ma"
+]
